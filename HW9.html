@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Site Admin</title>
+  <link rel="stylesheet" href="HW9.css" />
+</head>
+<body>
+  <section id="contact-admin" class="contact-section">
+    <h2>Contact the Site Admin</h2>
+    <p class="subtitle">Have a question or note for the site administrator? Send a message below.</p>
+
+    <form id="admin-contact-form" novalidate>
+      <div class="form-group">
+        <label for="name">Name (First and Last)</label>
+        <input type="text" id="name" name="name" placeholder="Jane Doe" />
+        <p id="name-error" class="error-message" role="alert"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="jane.doe@example.com" />
+        <p id="email-error" class="error-message" role="alert"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message <span id="char-count">(0/300)</span></label>
+        <textarea id="message" name="message" rows="5" maxlength="300" placeholder="Write your message here..."></textarea>
+        <p id="message-error" class="error-message" role="alert"></p>
+      </div>
+
+      <button type="submit" class="submit-btn">Send Message</button>
+      <p id="form-status" class="status-message" role="status"></p>
+    </form>
+  </section>
+
+  <script src="HW9.js"></script>
+</body>
+</html>
